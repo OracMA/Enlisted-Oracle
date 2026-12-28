@@ -1,4 +1,8 @@
-# Enlisted Oracle
+# Enlisted Oracle 
+
+ Для загрузки перейдите во вкладку «Релизы». Актуальный релиз — тот, у которого самая большая цифра (номер версии). Эта информация относится только к модификациям.
+
+ To download, go to the “Releases” tab. The current release is the one with the highest number (version number). This information applies only to modifications.
 
 A tool for analyzing players and teams in the game **Enlisted**.
 It captures screenshots, extracts nicknames, looks up their career stats,
